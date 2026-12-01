@@ -943,6 +943,7 @@
 | [0900-reordered-power-of-2](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/0900-reordered-power-of-2) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1140-stone-game-ii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1325,6 +1326,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2610-closest-prime-numbers-in-range](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/2610-closest-prime-numbers-in-range) |
@@ -1376,6 +1378,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -1653,6 +1656,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -1784,4 +1788,20 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/GHOSTs-OCTOPUS/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
